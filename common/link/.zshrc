@@ -149,7 +149,7 @@ function ti() {
 function () {
     # path might change in macOS, haven't figured it out yet
     local linuxpluginpath="/usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.plugin.zsh"
-    local macospluginpath="/usr/local/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
+    local macospluginpath="/opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
 
     [ "$(uname)" = "Linux" ] && [ -e "$linuxpluginpath" ] && source "$linuxpluginpath"
     [ "$(uname)" = "Darwin" ] && [ -e "$macospluginpath" ] && source "$macospluginpath"
